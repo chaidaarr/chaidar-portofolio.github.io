@@ -3,7 +3,7 @@
 Personal portfolio website with a dark-blue sky theme, built with plain HTML, CSS, and JavaScript (no framework, no build step).
 
 ## Live Demo
-https://chaidar.github.io/ 
+https://chaidaarr.github.io/chaidar-portofolio.github.io/
 
 ## Structure
 - `index.html` — main page
